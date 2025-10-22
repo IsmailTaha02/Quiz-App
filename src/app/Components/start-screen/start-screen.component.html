@@ -1,0 +1,22 @@
+<div class="page-container">
+  <div class="login-container">
+    <h3>Welcome To Quiz Game!!</h3>
+    <input type="text" id="" placeholder="Enter Your Name" [(ngModel)]="name" />
+    <input type="number" id="" placeholder="Enter Your Age" [(ngModel)]="age" />
+    <label for="quiz-type">Quiz Type:</label>
+    <select name="" id="quiz-type" [(ngModel)]="type">
+      <option value="">General</option>
+      <option value="sport">Sport</option>
+      <option value="math">Math</option>
+      <option value="cs">Computer Science</option>
+    </select>
+    <label for="quiz-level">Quiz Level:</label>
+    <select name="" id="quiz-level">
+      <option value="">Hard</option>
+      <option value="">Medium</option>
+      <option value="">Easy</option>
+    </select>
+
+    <button (click)="startQuiz()">Start Quiz</button>
+  </div>
+</div>

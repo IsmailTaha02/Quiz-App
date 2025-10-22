@@ -1,0 +1,25 @@
+<div class="page-container">
+  <div class="question-container">
+    <h3>{{ quizType }} Quiz</h3>
+    <div class="img-container">
+      <img src="{{ imgUrl }}" alt="Image Not Found" />
+    </div>
+    <p class="question">{{ pickedQuestion }}</p>
+    <div class="answers">
+      <p
+        *ngFor="let random of randoms"
+        (click)="isAnswered ? null : checkAnswer(answers[random], random)"
+        [ngClass]="{
+          'correct-answer': isAnswered && answers[random] === correctAnswer,
+          'wrong-answer':
+            isAnswered &&
+            selectedAnswer === random &&
+            answers[random] !== correctAnswer,
+        }"
+        [class.disabled]="isAnswered"
+      >
+        {{ answers[random] }}
+      </p>
+    </div>
+  </div>
+</div>
